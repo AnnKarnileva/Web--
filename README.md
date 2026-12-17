@@ -1,7 +1,8 @@
 # Web--
 "Ann's Art" - сайт интернет магазина украшений ручной работы. Карнильевой Анны Сергеевны 3-мд-15 2026 год.
 Интернет магазин бренда украшений ручной работы, на котором собраны все работы, методы и процессы создания аксессуаров. В результате пользователь выбирает понравившуюся вещь и оформляет заказ
-Сайт:
+
+Сайт: https://annkarnileva.github.io/Web--/
 Figma: https://www.figma.com/design/C0kIw0OsRF1hLueuaTvKjr/Ann-s-Art?m=auto&t=MjEu5qP3ulctOQsJ-6
 Главная - index.html - Flexbox
 Каталог - kategorii - CSS Grid
